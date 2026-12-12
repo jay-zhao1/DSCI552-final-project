@@ -1,0 +1,47 @@
+# Python environments and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+._*
+/tmp/
+
+# Course handout, datasets, and local archives
+/Final Project.pdf
+/Data/
+/data/
+/seg_train/
+/seg_test/
+*.zip
+
+# Model weights, checkpoints, prediction arrays, and logs
+*.keras
+*.h5
+*.npz
+*.npy
+*.log
+*.lock
+
+# Keep the shared split and audit, but skip original run outputs
+/artifacts/*
+!/artifacts/class_to_index.json
+!/artifacts/data_audit.json
+!/artifacts/duplicate_groups.json
+!/artifacts/split_manifest.json
+!/artifacts/test_manifest.json
+
+# Publish only the report and small summaries of finished cached runs
+/artifacts_cached/*
+!/artifacts_cached/final_report.pdf
+!/artifacts_cached/paired_bootstrap.json
+!/artifacts_cached/test_confusion_matrices.png
+!/artifacts_cached/full/
+/artifacts_cached/full/*/*
+!/artifacts_cached/full/*/results.json
+!/artifacts_cached/full/*/history.csv
+!/artifacts_cached/full/*/learning_curves.png

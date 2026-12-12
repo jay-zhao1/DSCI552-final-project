@@ -1,0 +1,1215 @@
+{
+  "1ef964e4f5290d17f34a66ee36b72e8ca53e01286dcc09dba7d10b591eb40a7a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/buildings/4634.jpg",
+      "label": 0
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/street/21170.jpg",
+      "label": 6
+    }
+  ],
+  "08d8cd29e9b79273795a13092575d9b3435c000e7d4c1769f459d363ae5436e4": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/buildings/5069.jpg",
+      "label": 0
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/2764.jpg",
+      "label": 6
+    }
+  ],
+  "bc7d06d89f0cdd63f7bab9c4bd1dc9a0d6ea543c64e51b16a395e1657eea22ad": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/buildings/4551.jpg",
+      "label": 0
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/1495.jpg",
+      "label": 6
+    }
+  ],
+  "98fa77a3e14dfacdca06eaa07dbf8bdd7900d25a009bcccfca14d9cf4552dc9b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (475).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1223).jpeg",
+      "label": 1
+    }
+  ],
+  "799fa7a0b30a71b387a58da5b7e4e812f0098011ebb2646282a8df52ad48fe77": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1136).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (515).jpeg",
+      "label": 1
+    }
+  ],
+  "89702d268e3ff3fb9d65368e56dfb41042b2c93a0a8cf4d411e82fda61f52d0f": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (724).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (231).jpeg",
+      "label": 1
+    }
+  ],
+  "f274e46173bca4c9a47e77c15e4194701b2715571847db178df52c4bb31e5943": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (964).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (169).jpeg",
+      "label": 1
+    }
+  ],
+  "475130a9fd7785b2b147742bae975922b50d0cd56ab0ad09e61ec701111225e9": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1189).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (114).jpeg",
+      "label": 1
+    }
+  ],
+  "26cca41cd3810edb1f4695905c964e735fbef8a86931fdbd1319cdc0584c6215": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (659).jpeg",
+      "label": 1
+    }
+  ],
+  "ad91f68f24670c1252bbcc05c98ef80ee46497fc34a5d6734dd8991ed899c79e": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (294).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (847).jpeg",
+      "label": 1
+    }
+  ],
+  "14a46a99dcf7c1bea076d13e2d41c7342a67800c4343536c07fa5d822ac86bb4": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (367).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (559).jpeg",
+      "label": 1
+    }
+  ],
+  "f06492e027b58d3bc094bece1ce20d3cd524659470efd03f07cecabb5d5f9b16": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (544).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (917).jpeg",
+      "label": 1
+    }
+  ],
+  "c5da2104a2c372416896946b1b82b18e2c9c2f91d41926c1f3a72cc81394918a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (381).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (961).jpeg",
+      "label": 1
+    }
+  ],
+  "a0a754b3bb32586af6c576ac2697ab418e1de3a35b3fe3db02d2e56f02ba9d0c": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1965).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (15).jpeg",
+      "label": 1
+    }
+  ],
+  "1b59e47bbb2fbdc4ec59b7d59ec14ae7f15a0c200c70841eaeac842ba1abc6bc": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (717).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (222).jpeg",
+      "label": 1
+    }
+  ],
+  "7ee99f2256aa44376784b0507d65a393c4a1057bf4976db1d4fb62d2ac7af5b1": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (937).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (501).jpeg",
+      "label": 1
+    }
+  ],
+  "3fe6c4ebb1b5a55d3ae36f84f2bf48eec8e3b5b23e165e236e0cb29877e1904a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1903).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (793).jpeg",
+      "label": 1
+    }
+  ],
+  "245b0f35968c16688a9cc24101adedf121315325aa329ac63c929d9c96337c22": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (753).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1846).jpeg",
+      "label": 1
+    }
+  ],
+  "948041d3a52624528a016f6c3fffa8d8a76ee18c0f0560a87621ac7066479103": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1862).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (15).jpeg",
+      "label": 1
+    }
+  ],
+  "1b0ac237a378c2309a2c5921c4fee6576a2a3774153f719984d412897c813f9a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (298).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (611).jpeg",
+      "label": 1
+    }
+  ],
+  "4ca244c4804e7e55ef39d43813d117089fe255340a56d7a2744eac3c5efd1c07": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (317).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (720).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (300).jpeg",
+      "label": 1
+    }
+  ],
+  "42183f958ec79a4dcddd8c935d1ad8cba3015668a8b51c00763e7147cd5585d0": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1252).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (528).jpeg",
+      "label": 1
+    }
+  ],
+  "627cc9240b00317fe133acadac7d84ac4749577f98b6f4f2d56f6502a9d7f172": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (491).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (877).jpeg",
+      "label": 1
+    }
+  ],
+  "47576ee011db9155bd53e38cd8dbe887fafc9889a47c25ad455ce2dbe8c95752": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (105).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (69).jpeg",
+      "label": 1
+    }
+  ],
+  "50a0eb1e0b2cebc46778e177174fcd6aad5a7451a3e5f50be1f7de7cc2bc0e4b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (335).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (941).jpeg",
+      "label": 1
+    }
+  ],
+  "c1403cfa24a255d655e68ad77f09eb076385748c96c8a85f271992bf133d260f": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (244).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (733).jpeg",
+      "label": 1
+    }
+  ],
+  "9c57e531b6835c1d27699ec23319ba2183da27604003e4502f08aeacd4b69dbd": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (308).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (894).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (3).jpeg",
+      "label": 1
+    }
+  ],
+  "bd0a4d57d9cf61b40eae8f3ac47ba12697b4f368acba1d810f9a3189746a5148": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (978).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (361).jpeg",
+      "label": 1
+    }
+  ],
+  "b1fb51032a130c71017d5e712bda4f66d630a381dbc5843f566e0cd23ff00d51": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (920).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (179).jpeg",
+      "label": 1
+    }
+  ],
+  "b540e89ce105520946537b64a6eb8e566813ce39ebf1c7d6b4bbb10c1cdbc8ef": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (633).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (746).jpeg",
+      "label": 1
+    }
+  ],
+  "9daa31ba73dfc23dc5131c221564c46af1cff6711dde04f928933b85ec0d1cda": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (742).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (397).jpeg",
+      "label": 1
+    }
+  ],
+  "f041b90be860cc5506581998c124e2f0aab6fd4b72f6fe002ab54298ac9e313b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (765).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (375).jpeg",
+      "label": 1
+    }
+  ],
+  "5bbe87ace7d7ad5315801534741b31ff64b45826f7080d22f71e5507cb42699b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (866).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (127).jpeg",
+      "label": 1
+    }
+  ],
+  "02c5b0cb123ca78553d1beffcd2f0c90ab61bf7eeba1f0eb9d951b5ab37acfef": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (542).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (69).jpeg",
+      "label": 1
+    }
+  ],
+  "8ec97fe43a34218703cb4b5a81451d33d4c937356bd2b245c4d3186f1fe8e34e": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (108).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (881).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (293).jpeg",
+      "label": 1
+    }
+  ],
+  "ea1acfb0b2bdb47012eeb951b236b9d7d5b1b4ff8b4885dfe9571e2c019e9dc1": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1831).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (913).jpeg",
+      "label": 1
+    }
+  ],
+  "3aeb9e84eb86f94cc9f304b986ec434ddaea400c15d20c03682ca11f33600b1c": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (14).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (827).jpeg",
+      "label": 1
+    }
+  ],
+  "c84a8e3df0613647edca9387286f6ca0128863a8125d4dd69c5de575720505d8": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (541).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (68).jpeg",
+      "label": 1
+    }
+  ],
+  "57ceb9a3bbd8c509973e0b3f158c9db3aeac4d74acb3a5a512779589b2b17b43": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (161).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (873).jpeg",
+      "label": 1
+    }
+  ],
+  "03d2e1f2712a1c595d41d934fb57a3b21ab61cc1b6ba4f3c4b46f2225f521b8b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1646).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (67).jpeg",
+      "label": 1
+    }
+  ],
+  "2b444400410af30447e16ccf178632b0e14c1650174165fa5e216866f0b8ea33": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (345).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1009).jpeg",
+      "label": 1
+    }
+  ],
+  "a0429e0efe2210886e7eda01ef3e0521973d875b6083da83ed4b50a9080d8fed": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (351).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (27).jpeg",
+      "label": 1
+    }
+  ],
+  "63348d6b8383f9b1c717d0be28ec1e3689c68399454d4fd79793ad17f7609131": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (845).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (297).jpeg",
+      "label": 1
+    }
+  ],
+  "4efc1df9a2dec9c48546e5f8475258f3201a5cedd1bd1b78bce3082ce41aea49": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (835).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (298).jpeg",
+      "label": 1
+    }
+  ],
+  "c86a25917a9f783bcbc4076111cb1407ef8dc9da1ba7684b713f7d7a04fea247": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1992).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (58).jpeg",
+      "label": 1
+    }
+  ],
+  "987adc922caa95dccf5bbecac28bd5c4092aed566f58fe87bb6d11af68fe1aa2": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (967).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (368).jpeg",
+      "label": 1
+    }
+  ],
+  "39975aa5477cba9ee872d539b47aa804fc95fbd43d4d6bbd1aa3572e9a1e5c9a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1176).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (405).jpeg",
+      "label": 1
+    }
+  ],
+  "db5b2fe6488b4e184d9f49da31d569b146732e4ab6819b82be2356681eb2c94f": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (480).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (743).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (94).jpeg",
+      "label": 1
+    }
+  ],
+  "16f5282abe77977d220d83786a8219a45907fec1e8ede39f8a45c432a6dec3f9": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (992).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (6).jpeg",
+      "label": 1
+    }
+  ],
+  "d1361fda698789f55d9454173511c91ff35afb17fe68fd409564d6e7c7ee370e": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (703).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (473).jpeg",
+      "label": 1
+    }
+  ],
+  "b6a3049d035f61c581d4026f4a44e7f2aa91e7dd51c5da38f87a23d714dab8c6": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (968).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (3).jpeg",
+      "label": 1
+    }
+  ],
+  "5b0761ef55ab6a980f9ff58f8b3944a9e0c58299af388a058adb70fe54a2ab0b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1046).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (164).jpeg",
+      "label": 1
+    }
+  ],
+  "dd92079cc5db409d9fb84460a807b474f0c088b0f9c40e01e4e4a2fd8515924c": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (994).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (494).jpeg",
+      "label": 1
+    }
+  ],
+  "3300535e24eb87a0f714003a01c38c97f933f44e95935d4e0b6bb68b1b40ab3a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (224).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (706).jpeg",
+      "label": 1
+    }
+  ],
+  "c790509b7b14caa530be8da76806f2dab46f2638fd317317b36f57e487e31ee5": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (821).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (149).jpeg",
+      "label": 1
+    }
+  ],
+  "707bdd1a72ed71ed5f39b7d6e8e7f1bdfbea1fddde6cf64668c2d31ad80e43b3": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1863).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (996).jpeg",
+      "label": 1
+    }
+  ],
+  "75ce7ad15eea38d6824c3610d7bd317c8e762913c5f94f7b8cc58eac2a596e56": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1851).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (8).jpeg",
+      "label": 1
+    }
+  ],
+  "dc53dfce59fc393b3cbdab0c0962bc019fa7a88fbfaf1ae57f10b91e8c39479c": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (488).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1153).jpeg",
+      "label": 1
+    }
+  ],
+  "d14f82c34768184b612e97fc66c723f7b0a2c9fca4a8200eeb8b21c58cf39c07": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1142).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (52).jpeg",
+      "label": 1
+    }
+  ],
+  "84908c85294240e52df16cfd5b7dfa2743c6b4071fd59f5370c941d441cf1cb0": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (875).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (420).jpeg",
+      "label": 1
+    }
+  ],
+  "b6e88a0029e88ecaf3e73ed134878ddf06a412377a5a7256aa51270cca4ca520": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1218).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (516).jpeg",
+      "label": 1
+    }
+  ],
+  "4f74965d5b75ed4a95ee206b7441bb7889a191647bc10803cf4328d67435b5fa": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (771).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (556).jpeg",
+      "label": 1
+    }
+  ],
+  "43fd3ce03c3abe1aad7d3398169aa87e7b627a5105a7cce86c6dd43f8ca82aa5": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (500).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (54).jpeg",
+      "label": 1
+    }
+  ],
+  "b969d3667ad0803471fc3be0da95f6edfabdc8ab23a723cce2223a0cdb55c510": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (439).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (725).jpeg",
+      "label": 1
+    }
+  ],
+  "de682534195a8a9f691ec7840e62640dab1c096f241143b940e4e8576314f822": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (949).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (1).jpeg",
+      "label": 1
+    }
+  ],
+  "847e09cb0eebec6e62ca9ac81ac209a6ba94ddf0d5ba7e23a873e346cccc4fb8": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (531).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1224).jpeg",
+      "label": 1
+    }
+  ],
+  "3da67b4d961f51b75b54888b060aacbc68a7ccf8dcdb81c356c5b9e259e8e168": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1456).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1864).jpeg",
+      "label": 1
+    }
+  ],
+  "ea77687c417033406f8210b56fc55dd2beec9425bf6eb5dca198b5c70e5371cc": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (505).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1212).jpeg",
+      "label": 1
+    }
+  ],
+  "c15d7b966fb5e3faff6df785004e4c3afaca8be1614a3d04387191ed9bfecf1a": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (271).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (741).jpeg",
+      "label": 1
+    }
+  ],
+  "6be6bd4e5c9fdc5d6976994f9201bf43996b489045c83023cb631874681751d2": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1021).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (538).jpeg",
+      "label": 1
+    }
+  ],
+  "bed14b68df92650d19441fa78a809593e4067c853ec17dacd454c968716d93d4": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1139).jpeg",
+      "label": 1
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (151).jpeg",
+      "label": 1
+    }
+  ],
+  "289b89975f44f40cbed2cdd3bf67247241e45017a02bdb40360f8ac6e7cee392": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (472).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1138).jpeg",
+      "label": 1
+    }
+  ],
+  "f5ebb11d7a47ba4601d09aef3fe3bd03ba4790b6d7ed24a47377e5c9b0174669": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (427).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (870).jpeg",
+      "label": 1
+    }
+  ],
+  "1606380de79a99c48227c978cc520d1349d857be05ee0d8e041b557e59d9634b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (825).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (310).jpeg",
+      "label": 1
+    }
+  ],
+  "faf98fc1c838fae21bcecf4ade77942911c1e9d173445e822ef02330cb2006da": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (506).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1173).jpeg",
+      "label": 1
+    }
+  ],
+  "ceef0994cf614bc4d5b692ec28261edbf995ef8e695836bf3eb772d050a36de4": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (139).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (477).jpeg",
+      "label": 1
+    }
+  ],
+  "151c6fcfd93f2766e7e4fa054b6b92fc1ebe27a023d798c3d01c176b25a70200": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/desert/Desert-Train (1979).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (79).jpeg",
+      "label": 1
+    }
+  ],
+  "ae6838624dc0ac2bf8993ce82b8f02a460b31878be8e68e1cfce0324e7c77dc4": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/forest/8689.jpg",
+      "label": 2
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/forest/8688.jpg",
+      "label": 2
+    }
+  ],
+  "4be57f1d67778164f50feb6090cb8a7b08ebe7637e582aa1adce521a8f372c84": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/forest/18807.jpg",
+      "label": 2
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/forest/15657.jpg",
+      "label": 2
+    }
+  ],
+  "9554e9a19a81fdb395d211435358b162de31c2b3acb020e6e863ae43f136a999": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/glacier/8191.jpg",
+      "label": 3
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/16696.jpg",
+      "label": 4
+    }
+  ],
+  "2702b4f323040bfd64caf52d56242cae54bf15bde9909f1d2cda57c25f81c82e": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/glacier/16044.jpg",
+      "label": 3
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/17775.jpg",
+      "label": 4
+    }
+  ],
+  "ec26362c10297d9f6f77bc1ab6d13c0b607f6041733d089539ba7c87dc242147": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/glacier/19319.jpg",
+      "label": 3
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/6518.jpg",
+      "label": 4
+    }
+  ],
+  "2b910be7ec5a40d59756d966c93e7d159d8e49918a6af3ddf1e406b5199e237b": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/glacier/10234.jpg",
+      "label": 3
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/7654.jpg",
+      "label": 4
+    }
+  ],
+  "8ff16db30c2e6742a953797dcfa43cad0e07fc420b0538b35f9043bc2e3179fc": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/glacier/8608.jpg",
+      "label": 3
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/19959.jpg",
+      "label": 4
+    }
+  ],
+  "8abeea822034f73fc5c499b11e1f893ee0144e48055a5f46cc9bbac372fe2ce8": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/7037.jpg",
+      "label": 4
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/sea/6337.jpg",
+      "label": 5
+    }
+  ],
+  "f90543d3b4dcef4e278a047de7626fa3d5122abd7f3458e047887c553bb58d58": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/14341.jpg",
+      "label": 4
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/glacier/21469.jpg",
+      "label": 3
+    }
+  ],
+  "95cf645dcc5e71a7b76d72f8c3cd38aa78a5a78d17bad66d9bcc376ea5a68d47": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/mountain/15770.jpg",
+      "label": 4
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/glacier/16827.jpg",
+      "label": 3
+    }
+  ],
+  "95ce860e4297c1eeb46ec0b5df2f45b680693596ad624e59853d90fde351ba85": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/sea/7872.jpg",
+      "label": 5
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/sea/19255.jpg",
+      "label": 5
+    }
+  ],
+  "5df7ef50dcb17f18dce56d30afcb45e2e00e610421051f93616d88628c21aac9": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/17693.jpg",
+      "label": 6
+    },
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/7618.jpg",
+      "label": 6
+    }
+  ],
+  "9d7de1bd8ef0d88a880b0a9e550cf5ab5adae5b621c0affbe61fab621353d73f": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/7293.jpg",
+      "label": 6
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/buildings/9769.jpg",
+      "label": 0
+    }
+  ],
+  "4f93f75b82d15e088b08ab1ba544de749e139437628d9b38b317e67c663abf4c": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/10408.jpg",
+      "label": 6
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/buildings/20805.jpg",
+      "label": 0
+    }
+  ],
+  "7823265cfabfe064e9c63afeb438932e476df252e07f71f04b2a67fa7f1e11cc": [
+    {
+      "split": "train",
+      "path": "Data/seg_train/street/373.jpg",
+      "label": 6
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/street/3492.jpg",
+      "label": 6
+    }
+  ],
+  "191f4e1909f8f2490e3ed48904727462ff71f91ebf41d32e3684dba26a4791e9": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (639).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (731).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (11).jpeg",
+      "label": 1
+    }
+  ],
+  "711c09a323451ea9ccdcd7be16b9862764d7fd826b3404df5889349fbe69bb80": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (726).jpeg",
+      "label": 1
+    },
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (328).jpeg",
+      "label": 1
+    }
+  ],
+  "b291c05f1a43dd8c886dcd8cb49f73f58ef23fa1613d2b37443e83e0ce9b1aa8": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1880).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (24).jpeg",
+      "label": 1
+    }
+  ],
+  "92c5ab29414b01ba7ceb874204730fadfd5ec1e812938912b93e7eb33a1721ca": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (18).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (85).jpeg",
+      "label": 1
+    }
+  ],
+  "90cf843788611b7dd6e595c5f1d99ced2447055508cc2b2b3a718b821d51a3df": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (1923).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Test (62).jpeg",
+      "label": 1
+    }
+  ],
+  "32cda7f222f18288b1add90151fa3fce715e7b806b814505575e601ce14a7111": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (767).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (293).jpeg",
+      "label": 1
+    }
+  ],
+  "c006db2cabf9ba4937a41c93c2ede9e6ac81a17381b979921dd3af0c603e101c": [
+    {
+      "split": "validation",
+      "path": "Data/seg_train/desert/Desert-Train (527).jpeg",
+      "label": 1
+    },
+    {
+      "split": "test",
+      "path": "Data/seg_test/desert/Desert-Valid (60).jpeg",
+      "label": 1
+    }
+  ]
+}
