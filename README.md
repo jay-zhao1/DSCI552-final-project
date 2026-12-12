@@ -4,6 +4,19 @@ This project compares four ImageNet backbones on seven scene classes. The origin
 
 The cached workflow writes its report and results to `artifacts_cached/`. The original image-based report (`artifacts/report.html`, local output) records the earlier run, including the 657-second ResNet50 epoch and its 7.30% validation error.
 
+## Executed submission notebook
+
+Open [DSCI552_Final_Project.ipynb](DSCI552_Final_Project.ipynb) in the repository root with Jupyter. The saved outputs include results for all four models and all three data splits, the learning curves, and the confusion matrices. The default mode displays the completed runs, checks published file digests, and recomputes metrics if the original probability archives are available locally.
+
+To reproduce the experiments, set `RUN_FROM_SCRATCH = True` in the notebook and run all cells after installing the environment and placing the course images as described below. The notebook writes its data audit and results under `artifacts_notebook_run/`.
+
+To rebuild the executed notebook from complete local runs:
+
+```sh
+uv pip install --python "${DSCI552_ENV:-$HOME/.venvs/dsci552}/bin/python" -r requirements-notebook.txt
+./scripts/python.sh -m scripts.build_submission_notebook
+```
+
 ## Cached feature experiments
 
 Run these commands from the repository root. The course data is supplied separately. Put the training ZIPs in `seg_train/` and `seg_test.zip` at the repository root, or use one of the extracted layouts below.

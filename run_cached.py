@@ -17,6 +17,11 @@ def main():
     parser.add_argument("--extract-batch", type=int, default=64)
     parser.add_argument("--variants", type=int, default=4)
     parser.add_argument("--artifacts", default="artifacts_cached")
+    parser.add_argument(
+        "--source",
+        default="artifacts",
+        help="Directory with the prepared data manifests",
+    )
     parser.add_argument("--smoke-only", action="store_true")
     args = parser.parse_args()
     logs = Path(args.artifacts) / "logs"
@@ -35,6 +40,8 @@ def main():
             str(epochs),
             "--artifacts",
             args.artifacts,
+            "--source",
+            args.source,
             "--variants",
             str(args.variants),
             "--extract-batch",
@@ -81,6 +88,8 @@ def main():
             "scene_project.cached_report",
             "--artifacts",
             args.artifacts,
+            "--source",
+            args.source,
         ],
         check=True,
     )

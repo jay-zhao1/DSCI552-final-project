@@ -1,0 +1,277 @@
+{
+  "model": "resnet101",
+  "smoke": false,
+  "epochs_completed": 20,
+  "best_epoch": 15,
+  "metrics": {
+    "train": {
+      "n": 12828,
+      "accuracy": 0.9446523230433427,
+      "classification_error": 0.05534767695665732,
+      "precision_macro": 0.9458207340528048,
+      "recall_macro": 0.9468013133657182,
+      "f1_macro": 0.9460872943731012,
+      "roc_auc_ovr_macro": 0.9965402556886561,
+      "confusion_matrix": [
+        [
+          1652,
+          1,
+          0,
+          0,
+          1,
+          2,
+          97
+        ],
+        [
+          0,
+          1597,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1802,
+          1,
+          10,
+          2,
+          0
+        ],
+        [
+          8,
+          17,
+          3,
+          1650,
+          209,
+          32,
+          4
+        ],
+        [
+          1,
+          28,
+          1,
+          139,
+          1816,
+          21,
+          4
+        ],
+        [
+          12,
+          16,
+          2,
+          4,
+          8,
+          1775,
+          2
+        ],
+        [
+          76,
+          2,
+          0,
+          0,
+          0,
+          2,
+          1826
+        ]
+      ],
+      "probability_classes": [
+        "buildings",
+        "desert",
+        "forest",
+        "glacier",
+        "mountain",
+        "sea",
+        "street"
+      ]
+    },
+    "validation": {
+      "n": 3206,
+      "accuracy": 0.9310667498440425,
+      "classification_error": 0.06893325015595753,
+      "precision_macro": 0.9320369327358841,
+      "recall_macro": 0.9335177794102225,
+      "f1_macro": 0.9326230259888655,
+      "roc_auc_ovr_macro": 0.9941985568209964,
+      "confusion_matrix": [
+        [
+          411,
+          0,
+          0,
+          0,
+          0,
+          1,
+          26
+        ],
+        [
+          1,
+          395,
+          0,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          442,
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          8,
+          3,
+          400,
+          51,
+          14,
+          2
+        ],
+        [
+          0,
+          3,
+          1,
+          52,
+          441,
+          5,
+          0
+        ],
+        [
+          1,
+          6,
+          2,
+          2,
+          3,
+          441,
+          0
+        ],
+        [
+          20,
+          1,
+          0,
+          0,
+          0,
+          0,
+          455
+        ]
+      ],
+      "probability_classes": [
+        "buildings",
+        "desert",
+        "forest",
+        "glacier",
+        "mountain",
+        "sea",
+        "street"
+      ]
+    },
+    "test": {
+      "n": 3400,
+      "accuracy": 0.9270588235294117,
+      "classification_error": 0.07294117647058829,
+      "precision_macro": 0.9282500344958328,
+      "recall_macro": 0.9312367259728059,
+      "f1_macro": 0.929397219553441,
+      "roc_auc_ovr_macro": 0.9940841842963017,
+      "confusion_matrix": [
+        [
+          403,
+          0,
+          0,
+          0,
+          1,
+          1,
+          32
+        ],
+        [
+          0,
+          398,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          472,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          8,
+          2,
+          456,
+          69,
+          16,
+          0
+        ],
+        [
+          1,
+          6,
+          1,
+          49,
+          460,
+          6,
+          2
+        ],
+        [
+          2,
+          11,
+          2,
+          3,
+          1,
+          490,
+          1
+        ],
+        [
+          27,
+          1,
+          0,
+          0,
+          0,
+          0,
+          473
+        ]
+      ],
+      "probability_classes": [
+        "buildings",
+        "desert",
+        "forest",
+        "glacier",
+        "mountain",
+        "sea",
+        "street"
+      ]
+    }
+  },
+  "manifest_hash": "dc973beb939d90e6b24fdf0fd80926c85d24031e0f89009a8b72560a249b5a1e",
+  "class_to_index": {
+    "buildings": 0,
+    "desert": 1,
+    "forest": 2,
+    "glacier": 3,
+    "mountain": 4,
+    "sea": 5,
+    "street": 6
+  },
+  "test_status": "evaluated once checkpoint selection was complete",
+  "test_fingerprint": "ec985ec82808e6a008368341621a105579bb18a9f8f93d03f73dd2da902d430b",
+  "extraction_seconds": 6344.991454286501,
+  "cache_bytes": 579735552,
+  "training_seconds": 11.974359581945464,
+  "total_seconds_this_invocation": 6444.023346290924,
+  "evaluation_stage_seconds": 1423.9206910000648,
+  "feature_variants": 4,
+  "extraction_batch_size": 64,
+  "training_batch_size": 32
+}

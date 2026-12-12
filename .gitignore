@@ -10,6 +10,9 @@ __pycache__/
 .DS_Store
 ._*
 /tmp/
+/artifacts_notebook_run/
+/*.ipynb
+!/DSCI552_Final_Project.ipynb
 
 # Course handout, datasets, and local archives
 /Final Project.pdf
