@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "root": "/Volumes/T7 Shield/557 project/Data/seg_test",
+  "root": "Data/seg_test",
   "class_to_index": {
     "buildings": 0,
     "desert": 1,

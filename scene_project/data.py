@@ -4,6 +4,7 @@ import hashlib
 import json
 import zipfile
 from collections import Counter, defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -30,29 +31,56 @@ def visible(path):
 
 
 def find_root(base, kind):
-    # Explicit conventional paths first, followed by a bounded recursive search.
-    candidates = [
+    candidates = (
         base / "Data" / kind / kind,
         base / "Data" / kind,
         base / kind / kind,
         base / kind,
-    ]
-    candidates += sorted(
-        p
-        for p in base.glob(f"**/{kind}")
-        if visible(p.relative_to(base)) and ".venv" not in p.parts
     )
     for root in candidates:
         if root.is_dir() and any((root / c).is_dir() for c in CLASSES):
             return root
+    for root in sorted(
+        p for p in base.glob(f"**/{kind}") if visible(p.relative_to(base))
+    ):
+        if root.is_dir() and any((root / c).is_dir() for c in CLASSES):
+            return root
     return None
+
+
+@lru_cache(maxsize=32)
+def _manifest_split_root(data_dir, split):
+    return find_root(data_dir, split)
+
+
+def resolve_image_path(data_dir, manifest_path):
+    """Resolve a DATA_DIR-relative image path, including published legacy manifests."""
+    relative = Path(manifest_path)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError(f"Image paths must be relative to DATA_DIR: {manifest_path}")
+    direct = data_dir / relative
+    if direct.is_file():
+        return direct
+    # The published runs retain their original manifest bytes and fingerprints.
+    # Rebase by split and class when the dataset has a different outer wrapper.
+    for index, part in enumerate(relative.parts):
+        if part not in ("seg_train", "seg_test"):
+            continue
+        suffix = relative.parts[index + 1 :]
+        if len(suffix) >= 2 and suffix[0] in CLASSES:
+            root = _manifest_split_root(data_dir, part)
+            candidate = root.joinpath(*suffix) if root else direct
+            if candidate.is_file():
+                return candidate
+            break
+    raise FileNotFoundError(f"Image not found under DATA_DIR: {manifest_path}")
 
 
 def extract(base, kind):
     existing = find_root(base, kind)
     if existing is not None:
         return existing
-    destination = base / "Data" / kind
+    destination = base / kind
     if kind == "seg_train":
         for cls in CLASSES:
             candidates = sorted(
@@ -69,10 +97,10 @@ def extract(base, kind):
                         or path.suffix.lower() not in EXTENSIONS
                     ):
                         continue
-                    if ".." in path.parts:
+                    if path.is_absolute() or ".." in path.parts:
                         raise ValueError(f"Unsafe ZIP path: {path}")
                     # Each provided training archive has images at its root.
-                    relative = Path(*[p for p in path.parts if p not in ("/", cls)])
+                    relative = Path(*path.parts[1:]) if path.parts[0] == cls else path
                     target = destination / cls / relative
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_bytes(archive.read(member))
@@ -90,14 +118,18 @@ def extract(base, kind):
                         or path.suffix.lower() not in EXTENSIONS
                     ):
                         continue
-                    if ".." in path.parts:
+                    if path.is_absolute() or ".." in path.parts:
                         raise ValueError(f"Unsafe ZIP path: {path}")
                     class_positions = [
                         i for i, p in enumerate(path.parts) if p in CLASSES
                     ]
                     if len(class_positions) != 1:
                         raise ValueError(f"Unknown test class in {path}")
-                    target = destination / Path(*path.parts[class_positions[0] :])
+                    if kind in path.parts[: class_positions[0]]:
+                        # Keep wrappers shipped in the official test archive.
+                        target = base / path
+                    else:
+                        target = destination / Path(*path.parts[class_positions[0] :])
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_bytes(archive.read(member))
     return find_root(base, kind)
@@ -143,6 +175,8 @@ def scan(root, base):
 
 def prepare(base, output, seed=552, refresh=False):
     base, output = Path(base).resolve(), Path(output)
+    if not base.is_dir():
+        raise FileNotFoundError(f"DATA_DIR is not a directory: {base}")
     train_root = extract(base, "seg_train")
     test_extraction_errors = []
     try:
@@ -195,7 +229,7 @@ def prepare(base, output, seed=552, refresh=False):
     # Never split training rows into the official test partition.
     test_manifest = dict(
         complete=bool(test_complete),
-        root=str(test_root) if test_root else None,
+        root=test_root.relative_to(base).as_posix() if test_root else None,
         class_to_index=manifest["class_to_index"],
         records=testing,
         fingerprint=digest(testing),
@@ -220,8 +254,8 @@ def prepare(base, output, seed=552, refresh=False):
     duplicate_groups = {h: rows for h, rows in groups.items() if len(rows) > 1}
     write_json(output / "duplicate_groups.json", duplicate_groups)
     audit = dict(
-        training_root=str(train_root),
-        test_root=str(test_root),
+        training_root=train_root.relative_to(base).as_posix(),
+        test_root=test_root.relative_to(base).as_posix() if test_root else None,
         training_counts=counts(training),
         train_counts=counts(manifest["train"]),
         validation_counts=counts(manifest["validation"]),

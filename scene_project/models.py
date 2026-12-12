@@ -5,6 +5,8 @@ import tensorflow as tf
 from PIL import Image
 from tensorflow import keras
 
+from .data import resolve_image_path
+
 MODEL_NAMES = ["resnet50", "efficientnetb0", "vgg16", "resnet101"]
 
 
@@ -95,7 +97,7 @@ def dataset(
     index_offset=0,
 ):
     """Stateless per-image augmentation: reproducible across restarts and backbones."""
-    paths = [str(base / r["path"]) for r in rows]
+    paths = [str(resolve_image_path(base, r["path"])) for r in rows]
     labels = [r["label"] for r in rows]
     ds = tf.data.Dataset.from_tensor_slices((paths, labels))
     if augment and shuffle:

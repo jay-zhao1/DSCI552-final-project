@@ -18,6 +18,9 @@ def main():
     parser.add_argument("--variants", type=int, default=4)
     parser.add_argument("--artifacts", default="artifacts_cached")
     parser.add_argument(
+        "--data-dir", type=Path, default=Path("."), help="Course dataset directory"
+    )
+    parser.add_argument(
         "--source",
         default="artifacts",
         help="Directory with the prepared data manifests",
@@ -34,6 +37,8 @@ def main():
             sys.executable,
             "-m",
             "scene_project.cached",
+            "--data-dir",
+            str(args.data_dir.resolve()),
             "--model",
             model,
             "--epochs",

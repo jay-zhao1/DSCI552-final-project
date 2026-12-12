@@ -12,7 +12,7 @@ from scene_project.data import CLASSES
 from scene_project.metrics import classification_metrics
 
 
-def verify(artifacts=Path("artifacts"), reload_checkpoints=False):
+def verify(artifacts=Path("artifacts"), reload_checkpoints=False, data_dir=Path(".")):
     mapping = json.loads((artifacts / "class_to_index.json").read_text())
     manifest = json.loads((artifacts / "split_manifest.json").read_text())
     assert mapping == manifest["class_to_index"] == dict(zip(CLASSES, range(7)))
@@ -64,7 +64,7 @@ def verify(artifacts=Path("artifacts"), reload_checkpoints=False):
             rows = [by_path[path] for path in saved["paths"].tolist()]
             ds = dataset(
                 rows,
-                Path.cwd(),
+                data_dir.resolve(),
                 run.name,
                 state["config"]["batch_size"],
                 manifest["seed"],
@@ -99,6 +99,7 @@ def verify(artifacts=Path("artifacts"), reload_checkpoints=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--artifacts", type=Path, default=Path("artifacts"))
+    parser.add_argument("--data-dir", type=Path, default=Path("."))
     parser.add_argument("--reload-checkpoints", action="store_true")
     args = parser.parse_args()
-    verify(args.artifacts, args.reload_checkpoints)
+    verify(args.artifacts, args.reload_checkpoints, args.data_dir)

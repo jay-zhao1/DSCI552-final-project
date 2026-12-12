@@ -104,7 +104,7 @@ def subset(rows, count):
 
 
 def train(args):
-    base = Path(args.root).resolve()
+    base = Path(args.data_dir).resolve()
     manifest = load_json(Path(args.artifacts) / "split_manifest.json")
     mapping = load_json(Path(args.artifacts) / "class_to_index.json")
     assert mapping == manifest["class_to_index"]
@@ -355,7 +355,7 @@ def add_test(args, model, results, run, manifest):
     results["metrics"]["test"] = evaluate(
         model,
         test["records"],
-        Path(args.root).resolve(),
+        Path(args.data_dir).resolve(),
         args.model,
         args.batch_size,
         manifest["seed"],
@@ -396,7 +396,7 @@ def evaluate_saved(args):
             results["metrics"][split] = evaluate(
                 model,
                 manifest[split],
-                Path(args.root).resolve(),
+                Path(args.data_dir).resolve(),
                 args.model,
                 args.batch_size,
                 manifest["seed"],

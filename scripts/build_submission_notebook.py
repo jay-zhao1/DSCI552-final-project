@@ -93,19 +93,32 @@ def notebook(inventory):
         import json
         import os
         import subprocess
+        import sys
         from pathlib import Path
 
         from IPython.display import Image, Markdown, display
 
-        PROJECT = Path.cwd()
+        # Project checkout and course data are independent.
+        PROJECT_DIR = Path.cwd()
+        if not (PROJECT_DIR / "run_cached.py").is_file():
+            PROJECT_DIR = PROJECT_DIR / "DSCI552-final-project"
+        PROJECT_DIR = PROJECT_DIR.resolve()
+
+        # Edit this one setting to point to the original course dataset.
+        # Examples: Path("/content/course_data") or Path("/content/drive/MyDrive/DSCI552")
+        DATA_DIR = Path(os.environ.get("DSCI552_DATA_DIR", PROJECT_DIR / "Data")).expanduser().resolve()
+
+        if not (PROJECT_DIR / "run_cached.py").is_file():
+            raise FileNotFoundError("Open the notebook in the project checkout, or set PROJECT_DIR.")
+        sys.path.insert(0, str(PROJECT_DIR))
         MODELS = ("resnet50", "efficientnetb0", "vgg16", "resnet101")
         SPLITS = ("train", "validation", "test")
         METRICS = ("precision_macro", "recall_macro", "f1_macro", "roc_auc_ovr_macro")
 
         # Change this to True to train in a separate directory from the course data.
         RUN_FROM_SCRATCH = False
-        RUNS = PROJECT / ("artifacts_notebook_run" if RUN_FROM_SCRATCH else "artifacts_cached")
-        SOURCE = RUNS / "data_audit" if RUN_FROM_SCRATCH else PROJECT / "artifacts"
+        RUNS = PROJECT_DIR / ("artifacts_notebook_run" if RUN_FROM_SCRATCH else "artifacts_cached")
+        SOURCE = RUNS / "data_audit" if RUN_FROM_SCRATCH else PROJECT_DIR / "artifacts"
         os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
         print(f"Comparing {len(MODELS)} models across {len(SPLITS)} splits.")
 
@@ -127,15 +140,16 @@ def notebook(inventory):
         if RUN_FROM_SCRATCH:
             if RUNS.exists():
                 raise FileExistsError("Move the old scratch run aside before starting a new one.")
-            source_path = SOURCE.relative_to(PROJECT).as_posix()
-            subprocess.run(["./scripts/python.sh", "-m", "scene_project",
-                            "--artifacts", source_path, "prepare"], check=True)
+            source_path = SOURCE.relative_to(PROJECT_DIR).as_posix()
+            subprocess.run([sys.executable, "-m", "scene_project",
+                            "--data-dir", str(DATA_DIR), "--artifacts", source_path,
+                            "prepare"], cwd=PROJECT_DIR, check=True)
             subprocess.run([
-                "./scripts/python.sh", "run_cached.py", "--artifacts", RUNS.name,
-                "--source", source_path,
+                sys.executable, "run_cached.py", "--artifacts", RUNS.relative_to(PROJECT_DIR).as_posix(),
+                "--data-dir", str(DATA_DIR), "--source", source_path,
                 "--epochs", "20", "--batch-size", "32", "--extract-batch", "64",
                 "--variants", "4",
-            ], check=True)
+            ], cwd=PROJECT_DIR, check=True)
             print("Mode: trained and evaluated all four backbones during this execution.")
         else:
             print("Mode: load the completed formal runs. Training did not run during notebook execution.")
@@ -148,7 +162,7 @@ def notebook(inventory):
         + dedent("""
             if not RUN_FROM_SCRATCH:
                 for name, expected in EXPECTED_SHA256.items():
-                    if hashlib.sha256((PROJECT / name).read_bytes()).hexdigest() != expected:
+                    if hashlib.sha256((PROJECT_DIR / name).read_bytes()).hexdigest() != expected:
                         raise ValueError(f"Artifact differs from the verified copy: {name}")
                 print(f"Verified {len(EXPECTED_SHA256)} artifact digests.")
         """).strip()
@@ -158,13 +172,16 @@ def notebook(inventory):
         markdown("""
             ### Reproduction modes
 
-            Open this notebook in the repository root. The default mode displays the
+            Open this notebook in the repository root and set `DATA_DIR` to the
+            folder containing the original course data. For Colab, point it to a
+            runtime folder or to an already mounted Google Drive folder.
+            The default mode displays the
             saved formal runs. The builder independently recomputed every final metric
             from the original prediction archives before recording the file digests.
             If the archives are present, this notebook also recomputes the metrics.
 
-            For a fresh run, install the environment with `./scripts/setup.sh`, put
-            the course data in the layout described in the README, and set
+            For a fresh run, install the dependencies in the notebook kernel,
+            keep the dataset folders and filenames as supplied, and set
             `RUN_FROM_SCRATCH = True`. The notebook invokes the original preparation
             and training commands. Scratch training can take several hours on CPU.
         """),
@@ -220,25 +237,30 @@ def notebook(inventory):
             # Run the existing RGB loader and augmentation on one training example.
             # Keep the course image itself out of the submission file.
             example = manifest["train"][0]
-            if (PROJECT / example["path"]).is_file():
+            from scene_project.data import resolve_image_path
+
+            try:
+                resolve_image_path(DATA_DIR, example["path"])
+            except FileNotFoundError:
+                print("Set DATA_DIR to the extracted course dataset to rerun the augmentation check.")
+            else:
                 import numpy as np
                 from scene_project.models import dataset
 
                 sample = [example]
                 seed = manifest["seed"]
-                clean, one_hot = next(iter(dataset(sample, PROJECT, "efficientnetb0", 1, seed)))
+                clean, one_hot = next(iter(dataset(sample, DATA_DIR, "efficientnetb0", 1, seed)))
                 original = clean[0].numpy()
                 print("Computed here: image shape", tuple(original.shape),
                       "and one-hot label", one_hot[0].numpy().astype(int).tolist())
                 rows = []
                 for version in range(4):
-                    batch = dataset(sample, PROJECT, "efficientnetb0", 1, seed,
+                    batch = dataset(sample, DATA_DIR, "efficientnetb0", 1, seed,
                                     augment=True, epoch=version + 1, shuffle=False)
                     pixels = next(iter(batch))[0][0].numpy()
                     rows.append((version + 1, f"{np.abs(pixels - original).mean():.2f}"))
                 show_table(["Augmented view", "Mean absolute RGB change"], rows)
-            else:
-                print("Place the course images in the repository to rerun the augmentation check.")
+
         """),
         markdown("""
             ## 1(c)(iii) Classifier and 1(c)(iv) training

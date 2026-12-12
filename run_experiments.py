@@ -21,6 +21,9 @@ parser.add_argument(
     "--deep-resnet", choices=["resnet101", "resnet152"], default="resnet101"
 )
 parser.add_argument("--artifacts", default="artifacts")
+parser.add_argument(
+    "--data-dir", type=Path, default=Path("."), help="Course dataset directory"
+)
 args = parser.parse_args()
 Path(args.artifacts, "logs").mkdir(parents=True, exist_ok=True)
 for model in ["resnet50", "efficientnetb0", "vgg16", args.deep_resnet]:
@@ -28,6 +31,8 @@ for model in ["resnet50", "efficientnetb0", "vgg16", args.deep_resnet]:
         sys.executable,
         "-m",
         "scene_project",
+        "--data-dir",
+        str(args.data_dir.resolve()),
         "--artifacts",
         args.artifacts,
         "train",

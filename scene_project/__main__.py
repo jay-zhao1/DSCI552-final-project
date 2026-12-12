@@ -8,7 +8,13 @@ def main():
     parser = argparse.ArgumentParser(
         description="DSCI 552 frozen ImageNet scene classification"
     )
-    parser.add_argument("--root", default=".", help="Dataset/repository root")
+    parser.add_argument(
+        "--data-dir",
+        "--root",
+        dest="data_dir",
+        default=".",
+        help="Course dataset directory",
+    )
     parser.add_argument("--artifacts", default="artifacts")
     sub = parser.add_subparsers(dest="command", required=True)
     prep = sub.add_parser("prepare")
@@ -39,7 +45,7 @@ def main():
     sub.add_parser("report")
     args = parser.parse_args()
     if args.command == "prepare":
-        prepare(args.root, args.artifacts, args.seed, args.refresh)
+        prepare(args.data_dir, args.artifacts, args.seed, args.refresh)
     elif args.command == "report":
         from .report import generate
 

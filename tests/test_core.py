@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from scene_project.data import CLASSES, prepare
+from scene_project.data import CLASSES, prepare, resolve_image_path
 from scene_project.metrics import classification_metrics
 
 
@@ -75,6 +75,21 @@ class CoreTests(unittest.TestCase):
             audit = prepare(root, out)
             self.assertFalse(audit["test_complete"])
             self.assertEqual(len(audit["unreadable_test"]), 1)
+
+    def test_legacy_manifest_resolves_under_relocated_course_folders(self):
+        with tempfile.TemporaryDirectory() as folder:
+            data_dir = Path(folder)
+            for split in ("seg_train", "seg_test"):
+                image = data_dir / split / split / "buildings" / "original name.jpg"
+                image.parent.mkdir(parents=True)
+                image.touch()
+                archived = f"Data/{split}/buildings/original name.jpg"
+                self.assertEqual(resolve_image_path(data_dir, archived), image)
+                self.assertEqual(
+                    resolve_image_path(data_dir, image.relative_to(data_dir)), image
+                )
+            with self.assertRaises(ValueError):
+                resolve_image_path(data_dir, "../original name.jpg")
 
 
 if __name__ == "__main__":

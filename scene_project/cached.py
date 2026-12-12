@@ -15,7 +15,7 @@ import numpy as np
 import tensorflow as tf
 from tensorflow import keras
 
-from .data import CLASSES, digest, write_json
+from .data import CLASSES, digest, resolve_image_path, write_json
 from .experiment import load_json, plot_history, subset
 from .metrics import classification_metrics
 from .models import MODEL_NAMES, dataset, make_head, make_model, preprocessing
@@ -33,7 +33,7 @@ def weight_hash(backbone):
 
 def verify_inputs(rows, root):
     for row in rows:
-        path = root / row["path"]
+        path = resolve_image_path(root, row["path"])
         if hashlib.sha256(path.read_bytes()).hexdigest() != row["sha256"]:
             raise ValueError(f"Input differs from audited manifest: {path}")
 
@@ -164,7 +164,7 @@ def verify_parity(direct, head, features, rows, options, variant=None):
 
 def run(args, output):
     started = time.perf_counter()
-    root = Path(args.root).resolve()
+    root = Path(args.data_dir).resolve()
     source = Path(args.source)
     manifest = load_json(source / "split_manifest.json")
     mapping = load_json(source / "class_to_index.json")
@@ -186,6 +186,11 @@ def run(args, output):
     if backbone.trainable_variables:
         raise ValueError("Expected a fully frozen backbone")
     dimension = int(backbone.output_shape[-1])
+    # Path lookup can change without changing the pixels. The manifest and
+    # verify_inputs already bind each cached row to its original file bytes.
+    pixel_pipeline = inspect.getsource(dataset).replace(
+        'resolve_image_path(base, r["path"])', 'base / r["path"]'
+    )
     identity = dict(
         version=1,
         manifest=digest(manifest),
@@ -199,7 +204,7 @@ def run(args, output):
         batch=args.extract_batch,
         chunk=CHUNK,
         preprocessing=digest(ast.dump(ast.parse(inspect.getsource(preprocessing)))),
-        image_pipeline=digest(ast.dump(ast.parse(inspect.getsource(dataset)))),
+        image_pipeline=digest(ast.dump(ast.parse(pixel_pipeline))),
         variants=args.variants,
         augmentation="202px random crop, horizontal flip, contrast 0.8-1.2, rotation ±36°, zoom 0.85-1.15, translation ±22.4px",
         tensorflow=tf.__version__,
@@ -418,7 +423,13 @@ def run(args, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", default=".")
+    parser.add_argument(
+        "--data-dir",
+        "--root",
+        dest="data_dir",
+        default=".",
+        help="Course dataset directory",
+    )
     parser.add_argument(
         "--source", default="artifacts", help="Existing split and audit directory"
     )
